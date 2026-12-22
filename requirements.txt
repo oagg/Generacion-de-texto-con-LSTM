@@ -1,0 +1,9 @@
+# Librerías utilizadas por main.ipynb.
+# Las versiones del entorno original no quedaron registradas.
+torch
+matplotlib
+scikit-learn
+
+# Entorno para abrir y ejecutar el notebook.
+jupyterlab
+ipykernel
