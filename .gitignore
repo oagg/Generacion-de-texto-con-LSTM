@@ -43,5 +43,8 @@ dist/
 runs/
 wandb/
 
+# Downloaded external evaluation material (provenance is in reports/).
+data/external/
+
 # Se conservan el notebook, el corpus, el checkpoint modelo_texto.pt,
 # la figura y los informes que forman parte del proyecto.

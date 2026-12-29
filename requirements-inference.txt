@@ -1,0 +1,5 @@
+# Inference, comparisons, external-text evaluation and tests only.
+# For a full dependency lock, use: uv sync --locked
+torch==2.9.0
+# PyTorch's NumPy bridge is initialized at import, even for tensor-only inference.
+numpy==2.2.6

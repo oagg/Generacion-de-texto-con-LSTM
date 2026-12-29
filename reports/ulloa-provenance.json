@@ -1,0 +1,20 @@
+{
+  "title": "Los pazos de Ulloa",
+  "author": "Emilia Pardo Bazán",
+  "original_publication": 1886,
+  "source_page": "https://www.gutenberg.org/ebooks/18005",
+  "source_url": "https://www.gutenberg.org/cache/epub/18005/pg18005.txt",
+  "source_sha256": "c42f30054c6389bcbb4a3a77de391571837f882ab198d77735551da726150450",
+  "copyright_status_at_source": "Public domain in the USA",
+  "selection": "First 6000 Unicode characters starting at the opening narrative marker",
+  "start_marker": "Por más que el jinete",
+  "transformations": {
+    "decode": "UTF-8 with optional BOM",
+    "newlines": "CRLF/CR normalized to LF before excerpt selection",
+    "gutenberg_italic_underscores_removed": 4
+  },
+  "raw_excerpt_characters": 6000,
+  "normalized_characters": 5996,
+  "normalized_sha256": "ad3335d13f9bec9cc1dba118fb45ed1893dba157b56f2bfa9f776d1aa333c2a2",
+  "scope": "One fixed opening excerpt, chosen before scoring; not a broad Spanish benchmark."
+}

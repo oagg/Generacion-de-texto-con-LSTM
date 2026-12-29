@@ -1,0 +1,29 @@
+{
+  "checkpoint": "modelo_texto.pt",
+  "checkpoint_sha256": "5e981018da5ec2538099d77ba7933f1c54ab871b37a9db35dc40f8a0554a8960",
+  "text_sha256": "ad3335d13f9bec9cc1dba118fb45ed1893dba157b56f2bfa9f776d1aa333c2a2",
+  "training_text_sha256": "6b6980190ef34f73b2496bcbf530596a16cdc7ebc39d03f20c9a53a93d73f3f2",
+  "source": "Los pazos de Ulloa (1886), Emilia Pardo Bazan; Project Gutenberg 18005; primer fragmento normalizado, ver ulloa-provenance.json",
+  "external_text_attested_by_operator": true,
+  "contamination_check": "Exact substring check only; cannot establish absence of all training overlap.",
+  "environment": {
+    "python": "3.10.11",
+    "torch": "2.9.0",
+    "platform": "macOS-27.2-arm64-arm-64bit",
+    "device": "cpu",
+    "cuda_version": null,
+    "cpu_threads": 1,
+    "dependency_lock_sha256": "59238a6d1881cce36bf048970384b4c63516fda559adcc197a780bc281b18286"
+  },
+  "metrics": {
+    "protocol": "fixed_context_next_character_teacher_forcing",
+    "context_characters": 100,
+    "total_characters": 5996,
+    "predicted_characters": 5896,
+    "warmup_characters_not_scored": 100,
+    "unknown_characters": 0,
+    "mean_nll_nats": 1.8229451829736882,
+    "bits_per_character": 2.629953975288564,
+    "perplexity": 6.190062496271255
+  }
+}

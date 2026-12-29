@@ -1,9 +1,8 @@
-# Librerías utilizadas por main.ipynb.
-# Las versiones del entorno original no quedaron registradas.
-torch
-matplotlib
-scikit-learn
-
-# Entorno para abrir y ejecutar el notebook.
-jupyterlab
-ipykernel
+# Notebook and figures. Minimal execution: requirements-inference.txt.
+# Exact transitive versions are recorded in uv.lock:
+# uv sync --locked --extra notebook
+-r requirements-inference.txt
+matplotlib==3.10.7
+scikit-learn==1.7.1
+jupyterlab>=4.4,<5
+ipykernel>=6.30,<8

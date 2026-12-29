@@ -93,8 +93,9 @@ def main():
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--device", default="auto", choices=["auto", "cpu", "cuda", "mps"])
     args = p.parse_args()
-    torch.manual_seed(args.seed)
     model, vocab = load_model(args.checkpoint, select_device(args.device))
+    # Seed sampling after model construction, as in notebook/comparison tools.
+    torch.manual_seed(args.seed)
     print(generate(model, vocab, args.prompt, args.length, args.temperature, args.top_k, args.top_p))
 
 
